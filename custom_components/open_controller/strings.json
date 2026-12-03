@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Bluetooth remote",
+        "description": "Enter the MAC address of the remote. You can also add it from a Bluetooth discovery.",
+        "data": {
+          "address": "MAC address",
+          "name": "Name"
+        }
+      },
+      "confirm": {
+        "title": "Bluetooth remote found",
+        "description": "Do you want to add {name}?"
+      }
+    },
+    "error": {
+      "invalid_address": "Invalid MAC address. Use the format AA:BB:CC:DD:EE:FF."
+    },
+    "abort": {
+      "already_configured": "This remote is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Button mapping",
+        "description": "Paste a JSON object that maps the raw HID report (hex) to a button name, for example {\"0400\": \"power\"}.",
+        "data": {
+          "button_map": "Button mapping (JSON)"
+        }
+      }
+    },
+    "error": {
+      "invalid_mapping": "Invalid JSON. Use an object in the format {\"HEX\": \"name\"}."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connected": {
+        "name": "Connected"
+      }
+    },
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "rssi": {
+        "name": "Signal strength"
+      },
+      "last_seen": {
+        "name": "Last seen"
+      }
+    },
+    "event": {
+      "button": {
+        "name": "Button"
+      }
+    }
+  }
+}

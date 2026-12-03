@@ -1,0 +1,17 @@
+{
+  "domain": "open_controller",
+  "name": "Open Controller",
+  "codeowners": ["@victorbillyph"],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "documentation": "https://github.com/victorbillyph/OpenRemote",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/victorbillyph/OpenRemote/issues",
+  "loggers": ["open_controller"],
+  "bluetooth": [
+    {
+      "service_uuid": "00001812-0000-1000-8000-00805f9b34fb"
+    }
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,61 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adicionar um controle Bluetooth",
+        "description": "Informe o endereço MAC do controle. Você também pode adicioná-lo pela descoberta Bluetooth.",
+        "data": {
+          "address": "Endereço MAC",
+          "name": "Nome"
+        }
+      },
+      "confirm": {
+        "title": "Controle Bluetooth encontrado",
+        "description": "Deseja adicionar {name}?"
+      }
+    },
+    "error": {
+      "invalid_address": "Endereço MAC inválido. Use o formato AA:BB:CC:DD:EE:FF."
+    },
+    "abort": {
+      "already_configured": "Este controle já está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Mapeamento de botões",
+        "description": "Cole um objeto JSON que mapeia o relatório HID bruto (hex) para o nome do botão, por exemplo {\"0400\": \"power\"}.",
+        "data": {
+          "button_map": "Mapa de botões (JSON)"
+        }
+      }
+    },
+    "error": {
+      "invalid_mapping": "JSON inválido. Use um objeto no formato {\"HEX\": \"nome\"}."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connected": {
+        "name": "Conectado"
+      }
+    },
+    "sensor": {
+      "battery": {
+        "name": "Bateria"
+      },
+      "rssi": {
+        "name": "Intensidade do sinal"
+      },
+      "last_seen": {
+        "name": "Visto por último"
+      }
+    },
+    "event": {
+      "button": {
+        "name": "Botão"
+      }
+    }
+  }
+}
